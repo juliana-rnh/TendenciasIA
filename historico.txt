@@ -296,3 +296,4 @@ hookdeck/mcp-events-bridge
 Huldoser/test-inventory-mcp
 Bitrig
 Strix
+Bubble
