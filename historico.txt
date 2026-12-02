@@ -297,3 +297,4 @@ Huldoser/test-inventory-mcp
 Bitrig
 Strix
 Bubble
+JackHamr
