@@ -300,3 +300,6 @@ Bubble
 JackHamr
 Autonoma AI
 Google Antigravity
+Vibecode
+Base44
+Lovable MCP Server
