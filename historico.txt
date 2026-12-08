@@ -306,3 +306,4 @@ Lovable MCP Server
 Aikido
 Glideep
 Mistral Multimodal Embed (Clipstral)
+Hallmark
