@@ -309,3 +309,7 @@ Mistral Multimodal Embed (Clipstral)
 Hallmark
 ProofForge
 Remy
+Junie
+Kilo Code
+Augment Code
+Factory Droid
