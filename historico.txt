@@ -313,3 +313,5 @@ Junie
 Kilo Code
 Augment Code
 Factory Droid
+Lovable
+Vibecode
