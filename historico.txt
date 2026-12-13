@@ -315,3 +315,6 @@ Augment Code
 Factory Droid
 Lovable
 Vibecode
+LightSprint
+preflight
+Bilt
