@@ -322,3 +322,4 @@ TestSprite
 CodinIT.dev
 TalkiTo
 Aikido
+GPT Image 2
