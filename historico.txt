@@ -323,3 +323,7 @@ CodinIT.dev
 TalkiTo
 Aikido
 GPT Image 2
+Roo Code
+Octomind
+Uizard
+Graphite
