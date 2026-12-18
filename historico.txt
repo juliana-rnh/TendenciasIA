@@ -327,3 +327,5 @@ Roo Code
 Octomind
 Uizard
 Graphite
+Aperture
+TheySaid
