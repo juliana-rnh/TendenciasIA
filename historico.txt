@@ -329,3 +329,6 @@ Uizard
 Graphite
 Aperture
 TheySaid
+Promptfoo
+EvalShift
+Magic Patterns
