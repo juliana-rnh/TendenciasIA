@@ -332,3 +332,7 @@ TheySaid
 Promptfoo
 EvalShift
 Magic Patterns
+Graphite
+Octomind
+TesterArmy
+Uizard
