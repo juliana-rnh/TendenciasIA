@@ -336,3 +336,7 @@ Graphite
 Octomind
 TesterArmy
 Uizard
+CodeMetal
+Factory AI
+Roost.ai
+Ventrilo.ai
