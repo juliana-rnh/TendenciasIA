@@ -340,3 +340,6 @@ CodeMetal
 Factory AI
 Roost.ai
 Ventrilo.ai
+DeviQA
+Vibecode
+Glide
