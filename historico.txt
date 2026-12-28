@@ -347,3 +347,5 @@ Phonebox
 Phonebox
 Phonebox
 Daxly
+Minitap
+Explorbot
